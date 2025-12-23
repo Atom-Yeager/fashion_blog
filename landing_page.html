@@ -4,56 +4,170 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="landing_page.css" />
   </head>
   <body>
     <header>
-      <nav class="top-nav">
-        <ul>
-          <li>
-            <a href="#"
-              ><img src="icons/icons8-facebook-50.png" alt="Facebook"
-            /></a>
-          </li>
-          <li>
-            <a href="#"><img src="icons/icons8-x-50.png" alt="X" /></a>
-          </li>
-          <li>
-            <a href="#"
-              ><img src="icons/icons8-instagram-50.png" alt="Instagram"
-            /></a>
-          </li>
-          <li>
-            <a href="#"
-              ><img src="icons/icons8-tiktok-50.png" alt="Tiktok"
-            /></a>
-          </li>
+      <nav class="navbar-container">
+        <div class="blog-logo">
+          <img src="icons/icons8-x-50.png" alt="Fashionista Logo" />
+          <h2>Fashionista</h2>
+        </div>
+        <ul class="blog-nav-container">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Contact</a></li>
         </ul>
-        <div class="user-nav">
-          <p>LOG IN</p>
+        <div class="nav-auth-container">
+          <p class="log-in"><a href="#">Log In</a></p>
+          <p class="sign-up"><a href="#">Sign Up</a></p>
         </div>
       </nav>
-      <nav class="mid-nav">
-        <h1>Fashionista</h1>
-      </nav>
-      <nav class="bottom-nav">
-        <ul>
-          <li><a href="#">Fashion</a></li>
-          <li><a href="#">Beauty</a></li>
-          <li><a href="#">Style</a></li>
-          <li><a href="#">Wedding</a></li>
-          <li><a href="#">Shop</a></li>
-        </ul>
-        <div class="shop-nav">
-          <a href=""><img src="icons/icons8-x-50.png" alt="cart" /></a>
-          <a href=""><img src="icons/icons8-x-50.png" alt="search" /></a>
+      <div class="intro-container">
+        <div class="left-intro">
+          <img src="icons/icons8-x-50.png" alt="Filler" />
+          <p class="button-text">Text</p>
+          <p class="surround-text">Style</p>
         </div>
-      </nav>
-      <div clas="intro-container">
-        <img src="content/img1.jpeg" alt="" />
+        <div class="middle-intro">
+          <h2>Build Stunning Websites in Minutes with AI</h2>
+          <p>
+            Create professional, high-converting websites without coding or
+            design skills. Just describe your idea and AI does the rest.
+          </p>
+        </div>
+        <div class="right-intro">
+          <p>AI Image Generator</p>
+          <img src="icons/icons8-x-50.png" alt="Filler" />
+        </div>
       </div>
     </header>
-    <main></main>
+
+    <main>
+      <section class="input-container">
+        <textarea
+          class="input-textBox"
+          name="bubble-textbox"
+          id="textBox"
+          placeholder="Write a short description of your company"
+        ></textarea>
+        <div class="input-buttons-container">
+          <p class="white-button">Project type</p>
+          <p class="white-button">Industry</p>
+          <p class="white-button">Page Length</p>
+        </div>
+      </section>
+
+      <section class="customer-container">
+        <div class="upper-section">
+          <p>Built for Every Idea & Every Creator</p>
+          <div class="initial-prompt">
+            <p>
+              Whether you are launching fast or scaling smart, our AI website
+              builder to your needs, no code required
+            </p>
+            <p class="white-button">Start building your website</p>
+          </div>
+        </div>
+        <div class="lower-section">
+          <div class="idea-bubble">
+            <p>Startups & MVPs</p>
+            <img src="icons/icons8-x-50.png" alt="" />
+          </div>
+          <div class="idea-bubble">
+            <p>Marketing Campaigns</p>
+            <img src="icons/icons8-x-50.png" alt="" />
+          </div>
+          <div class="idea-bubble">
+            <p>Freelancers & Creators</p>
+            <img src="icons/icons8-x-50.png" alt="" />
+          </div>
+          <div class="idea-bubble">
+            <p>Ecommerce & Online Stores</p>
+            <img src="icons/icons8-x-50.png" alt="" />
+          </div>
+        </div>
+      </section>
+      <section class="steps-container">
+        <div class="steps-left">
+          <div class="steps-form">
+            <form action="">
+              <input
+                type="text"
+                name="storeName"
+                id="storeName"
+                placeholder="store name"
+              />
+              <input
+                type="text"
+                name="description"
+                id="pageDescription"
+                placeholder="page description"
+              />
+            </form>
+          </div>
+        </div>
+        <div class="steps-right">
+          <h2>Create Your Website in 3 Simple Steps</h2>
+          <h3>
+            Whether you are launching fast or scaling smart, our AI website
+            builder adapts to your needs, no code required
+          </h3>
+          <div class="steps-description-box">
+            <h2>Describe Your Idea</h2>
+            <p>Tell us about your business</p>
+
+            <h2>AI Builds Your Website</h2>
+            <p>
+              Our AI instantly generated your website layout, output and design
+              included
+            </p>
+
+            <h2>Customize and Publish</h2>
+            <p>
+              Edit text, images, and sections, then publish your website with
+              one click, hassle-free
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="ai-features-container">
+        <div class="ai-features-heading">
+          <h2>Powerful AI Features to Build Websites Faster</h2>
+        </div>
+        <div class="ai-features-box">
+          <img src="" alt="" />
+          <h3>Intelligent Design System</h3>
+          <p>
+            Automatically apply balanced colors, fonts, spacing and components
+            for a consistent brand identity
+          </p>
+        </div>
+        <div class="ai-features-box">
+          <img src="" alt="" />
+          <h3>Intelligent Design System</h3>
+          <p>
+            Automatically apply balanced colors, fonts, spacing and components
+            for a consistent brand identity
+          </p>
+        </div>
+        <div class="ai-features-box">
+          <img src="" alt="" />
+          <h3>Intelligent Design System</h3>
+          <p>
+            Automatically apply balanced colors, fonts, spacing and components
+            for a consistent brand identity
+          </p>
+        </div>
+      </section>
+    </main>
     <footer>
       <p>&copy; 2024 Fashion Blog. All rights reserved.</p>
     </footer>
